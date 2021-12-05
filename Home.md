@@ -16,3 +16,39 @@
 - tbd.
 
 ## Podcast Canvas Checkliste
+**Zweck & Vision**
+- Warum willst du den Podcast wirklich, wirklich machen? Was ist der Zweck des Podcasts?
+- Wie soll der Podcast in 1, 3 oder 5 Jahren aussehen?
+
+**Zuhörer*innen & Zielgruppe**
+- Welche Zielgruppen hat der Podcast? Wer soll zuhören?
+
+**Format**
+- Welches Format soll der Podcast haben?
+- Wie viele Personen sollen im Podcast sprechen? (fest oder variabel?)
+- Welche Themen werden im Podcast behandelt?
+- Gibt es im Podcast Rubriken?
+
+**Name & Cover Art**
+- Wie soll der Podcast heißen?
+- Wie soll das Cover Art aussehen (Größe: 3000x3000px)?
+
+**Host & Gäste**
+- Wer ist Gastgeber*in?
+- Wer sind regelmäßg Teilnehmende?
+- Soll es Gäste geben?
+
+**Technik**
+- Welche Hardware wird zur Produktion verwendet (Audiorecorder, Audiointerfaces, Mikrofone etc.)?
+- Welche Software wird zur Produktion verwendet?
+
+**Podhosting**
+- Wo sollen die Mediendateien des Podcasts bereitgestellt werden? Eigenes Hosting oder Cloud Dienst?
+
+**Kanäle**:
+- Auf welchen Kanälen wird der Podcast veröffentlicht (RSS-Feed, Spotify etc.)?
+- Auf welchen Kanälen wird der Podcast und kommuniziert (Soziale Medien, Twitter etc.)?
+
+**Aufwand und Nutzen**
+- Welcher Aufwand entsteht aus der Konzeption oben (Zeit & Geld)?
+- Welchen Nutzen hast du von dem Podcast? Rechtfertig der Nutzen den Aufwand?
