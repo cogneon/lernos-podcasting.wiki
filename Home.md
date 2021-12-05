@@ -1,16 +1,22 @@
 # Checklisten
 ## Podcast Workflow Checkliste
 **Planen und Abstimmen**
-- tbd.
+- Terminfindung
+- Themen
+- Aufnahmesituation (Test)
 
 **Aufnehmen und Streamen**
-- tbd.
+- Livestream
 
 **Bearbeiten und Exportieren**
-- tbd.
+- Schneiden
+- Rendern
 
 **Hochladen und Beschreiben**
-- tbd.
+- Shownotes
+- Transkript (manuell, automatisch)
+- Kapitelmarken
+- Kapitelbilder
 
 **Veröffentlichen und Kommunizieren**
 - tbd.
