@@ -31,7 +31,8 @@
 
 **Format**
 - Welches Format soll der Podcast haben?
-- Wie viele Personen sollen im Podcast sprechen? (fest oder variabel?)
+- Wie viele Personen sollen im Podcast sprechen? (Solo/Monolog, Dialog/Interview, Gesprächsrunde)
+- Feste oder variabele Besetzung?
 - Welche Themen werden im Podcast behandelt?
 - Gibt es im Podcast Rubriken?
 
