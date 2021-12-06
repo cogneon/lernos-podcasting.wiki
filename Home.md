@@ -1,9 +1,10 @@
 # Checklisten
 ## Podcast Workflow Checkliste
 **Planen und Abstimmen**
-- Terminfindung
-- Themen
-- Aufnahmesituation (Test)
+- Terminfindung (Puffer vorher und nachher einplanen)
+- Themen für die Episode
+- Ort für gemeinsame Dokumentation
+- Aufnahmesituation (Testtermin einplanen)
 
 **Aufnehmen und Streamen**
 - Livestream
