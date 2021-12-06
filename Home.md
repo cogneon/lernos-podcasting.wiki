@@ -31,12 +31,14 @@
 - Welche Zielgruppen hat der Podcast? Wer soll zuhören?
 
 **Format**
+- Welchem Genre kann der Podcast zugeordnet werden? (News, Weiterbildung, Interview, ...)
 - Welches Format soll der Podcast haben?
-- Wie viele Personen sollen im Podcast sprechen? (Solo/Monolog, Dialog/Interview, Gesprächsrunde)
-- Feste oder variabele Besetzung?
 - Welche Themen werden im Podcast behandelt?
 - Gibt es im Podcast Rubriken?
-- Welche länge soll der Podcast undgefähr haben? (kurz < 30 Min., mittel < 60 Min., lang > 60 Min.)
+- Welche Länge soll der Podcast undgefähr haben? (kurz < 30 Min., mittel < 60 Min., lang > 60 Min.)
+- Soll es Intro, Outro geben?
+- Soll es Bumper (z.B. zum Abgrenzen von Rubriken) geben?
+- Wird im Podcast ein Soundboard benötigt?
 
 **Name & Cover Art**
 - Wie soll der Podcast heißen?
@@ -46,6 +48,8 @@
 - Wer ist Gastgeber*in?
 - Wer sind regelmäßg Teilnehmende?
 - Soll es Gäste geben?
+- Wie viele Personen sollen im Podcast sprechen? (Solo/Monolog, Dialog/Interview, Gesprächsrunde)
+- Feste oder variabele Besetzung?
 
 **Technik**
 - Welche Hardware wird zur Produktion verwendet (Audiorecorder, Audiointerfaces, Mikrofone etc.)?
