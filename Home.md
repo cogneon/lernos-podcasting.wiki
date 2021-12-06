@@ -36,6 +36,7 @@
 - Feste oder variabele Besetzung?
 - Welche Themen werden im Podcast behandelt?
 - Gibt es im Podcast Rubriken?
+- Welche länge soll der Podcast undgefähr haben? (kurz < 30 Min., mittel < 60 Min., lang > 60 Min.)
 
 **Name & Cover Art**
 - Wie soll der Podcast heißen?
